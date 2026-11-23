@@ -24,8 +24,8 @@
 	 * All mutations go through the injected DataAdapter (standalone or CP).
 	 */
 	import { getContext } from 'svelte';
-	import type { DataAdapter, ContextNode, ContextLink } from '$lib/cp-shared';
-	import { getNodeLabels } from '$lib/cp-shared';
+	import type { DataAdapter, ContextNode, ContextLink } from '#lib/cp-shared.ts';
+	import { getNodeLabels } from '#lib/cp-shared.ts';
 	import {
 		getPatternsForCanvas,
 		rawLookups as staticLookups,
@@ -33,7 +33,7 @@
 		type Pattern,
 		type PatternLookups,
 		type PatternDictionary
-	} from '$lib/shared-data/patterns';
+	} from '#lib/shared-data/patterns.ts';
 
 	// Filter the master to only patterns relevant to this canvas.
 	const staticPatterns: Pattern[] = getPatternsForCanvas('canvas_data_contract');

@@ -1,17 +1,17 @@
 <script lang="ts">
-	import CanvasSection from '$lib/components/canvas/CanvasSection.svelte';
-	import CanvasAreaShell from '$lib/components/canvas/CanvasAreaShell.svelte';
-	import ExportMenu, { offerExport, type ExportMenuGroup } from '$lib/components/canvas/ExportMenu.svelte';
+	import CanvasSection from '#lib/components/canvas/CanvasSection.svelte';
+	import CanvasAreaShell from '#lib/components/canvas/CanvasAreaShell.svelte';
+	import ExportMenu, { offerExport, type ExportMenuGroup } from '#lib/components/canvas/ExportMenu.svelte';
 	import ContractAgreementView from './ContractAgreementView.svelte';
 	import ContractExampleDataView from './ContractExampleDataView.svelte';
 	import ContractPatternsTab from './ContractPatternsTab.svelte';
 	import ContractStepsView from './ContractStepsView.svelte';
 	import PatternValueDropdown from './PatternValueDropdown.svelte';
-	import type { ContextNode, ContextLink } from '$lib/cp-shared';
-	import type { DataAdapter } from '$lib/cp-shared';
+	import type { ContextNode, ContextLink } from '#lib/cp-shared.ts';
+	import type { DataAdapter } from '#lib/cp-shared.ts';
 	import type { ExampleDataRow } from '../../types';
-	import { getNodeLabels } from '$lib/cp-shared';
-	import { getPattern, getPatternValues } from '$lib/shared-data/patterns';
+	import { getNodeLabels } from '#lib/cp-shared.ts';
+	import { getPattern, getPatternValues } from '#lib/shared-data/patterns.ts';
 	import { getContext, type Snippet } from 'svelte';
 	// Relative, not $lib: the Context Plane imports this component, and $lib there is its own folder
 	import { METADATA_COLOR, PATTERN_AREAS, SECTIONS, type PatternAreaCanon, type SectionLabel } from '../../canon/steps';

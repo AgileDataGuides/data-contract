@@ -5,10 +5,10 @@
 		exportJSON,
 		renameModel,
 		updateDescription
-	} from '$lib/stores/contract.svelte';
-	import { contextPlaneToContract } from '$lib/converters/context-plane';
-	import ExportMenu, { offerExport, type ExportMenuGroup } from '$lib/components/canvas/ExportMenu.svelte';
-	import { stepsTabLabel } from '$lib/canon/steps';
+	} from '#lib/stores/contract.svelte.ts';
+	import { contextPlaneToContract } from '#lib/converters/context-plane.ts';
+	import ExportMenu, { offerExport, type ExportMenuGroup } from '#lib/components/canvas/ExportMenu.svelte';
+	import { stepsTabLabel } from '#lib/canon/steps.ts';
 
 	let {
 		activeTab = $bindable('steps'),
@@ -130,10 +130,10 @@
 				const data = JSON.parse(text);
 				if (data.nodes && data.links) {
 					const contractModel = contextPlaneToContract(data);
-					const { importJSON } = await import('$lib/stores/contract.svelte');
+					const { importJSON } = await import('#lib/stores/contract.svelte.ts');
 					await importJSON(JSON.stringify(contractModel));
 				} else {
-					const { importJSON } = await import('$lib/stores/contract.svelte');
+					const { importJSON } = await import('#lib/stores/contract.svelte.ts');
 					await importJSON(text);
 				}
 			} catch { alert('Could not parse JSON file'); }

@@ -11,8 +11,8 @@
 
 import YAML from 'yaml';
 import type { Language, GraphData, ValidationResult } from './types.js';
-import type { ContextNode, ContextLink } from '$lib/cp-shared';
-import { getNodeLabels } from '$lib/cp-shared';
+import type { ContextNode, ContextLink } from '#lib/cp-shared.ts';
+import { getNodeLabels } from '#lib/cp-shared.ts';
 
 const entityMap: Record<string, string> = {
 	metric_tree_model: 'SemanticModel',

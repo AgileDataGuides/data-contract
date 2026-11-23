@@ -5,8 +5,8 @@
 	// reachable at any time and no step blocks another. Each row's status line
 	// reads off the contract, so the 12 Steps tab and the Canvas grid are two
 	// views of the same cards.
-	import CanvasAreaShell from '$lib/components/canvas/CanvasAreaShell.svelte';
-	import type { ContextLink, ContextNode } from '$lib/cp-shared';
+	import CanvasAreaShell from '#lib/components/canvas/CanvasAreaShell.svelte';
+	import type { ContextLink, ContextNode } from '#lib/cp-shared.ts';
 	import type { ExampleDataRow } from '../../types';
 	import {
 		CHECK,

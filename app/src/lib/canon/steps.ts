@@ -14,7 +14,7 @@
 // organisation" never "the business", no em dashes, step labels in the form
 // "Step 3 - Team and Personas".
 
-import { listDeliveryTypeLabels } from '$lib/shared-data/delivery-types';
+import { listDeliveryTypeLabels } from '#lib/shared-data/delivery-types.ts';
 
 /** The neutral slate of the metadata areas: Domain, Status and the pattern areas. */
 export const METADATA_COLOR = '#64748b';

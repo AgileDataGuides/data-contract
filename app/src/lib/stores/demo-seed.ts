@@ -14,7 +14,7 @@
 // To roll out updated examples to existing visitors, bump SEED_VERSION
 // to today's date and re-publish.
 
-import { applyDemoSeeds } from '$lib/cp-shared-demo-seed';
+import { applyDemoSeeds } from '#lib/cp-shared-demo-seed/index.ts';
 import type { ContractModel } from '../types';
 import { migrateModel } from './contract.svelte';
 

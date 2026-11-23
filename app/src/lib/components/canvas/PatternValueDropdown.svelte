@@ -15,7 +15,7 @@
 	 * palette rotation used by the cycling chips (see
 	 * DESIGN_SYSTEM.md § Pattern-Driven Chip + tokens.md § pattern_chip_palette).
 	 */
-	import { getValueDescriptions } from '$lib/shared-data/patterns';
+	import { getValueDescriptions } from '#lib/shared-data/patterns.ts';
 
 	let {
 		patternId,

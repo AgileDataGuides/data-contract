@@ -1,6 +1,6 @@
-import type { DataAdapter, ContextNode, ContextLink } from '$lib/cp-shared';
-import type { ContractModel, ContractPatternType, ContractPatternOverride } from '$lib/types';
-import { contractToContextPlane } from '$lib/converters/context-plane';
+import type { DataAdapter, ContextNode, ContextLink } from '#lib/cp-shared.ts';
+import type { ContractModel, ContractPatternType, ContractPatternOverride } from '#lib/types.ts';
+import { contractToContextPlane } from '#lib/converters/context-plane.ts';
 
 /**
  * Create a DataAdapter that wraps the contract store for standalone mode.

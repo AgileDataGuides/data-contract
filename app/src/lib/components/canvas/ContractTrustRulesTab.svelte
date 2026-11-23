@@ -13,9 +13,9 @@
 	 * Design system: Tailwind throughout, same chip/card/button vocabulary as
 	 * ContractPatternsTab. Click-to-edit on rows; click-outside to commit.
 	 */
-	import { TRUST_RULE_CATEGORIES } from '$lib/types';
-	import { store, upsertTrustRule, deleteTrustRule } from '$lib/stores/contract.svelte';
-	import type { TrustRule } from '$lib/types';
+	import { TRUST_RULE_CATEGORIES } from '#lib/types.ts';
+	import { store, upsertTrustRule, deleteTrustRule } from '#lib/stores/contract.svelte.ts';
+	import type { TrustRule } from '#lib/types.ts';
 
 	// New-rule form state
 	let newName = $state('');

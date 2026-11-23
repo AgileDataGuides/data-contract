@@ -22,23 +22,23 @@
 		setColumnTrustRules,
 		setColumnGlossaryTerms,
 		reorderItem
-	} from '$lib/stores/contract.svelte';
-	import { contractToContextPlane, contextPlaneToContract } from '$lib/converters/context-plane';
-	import { seedDemoIfEmpty } from '$lib/stores/demo-seed';
-	import { contractToRtf } from '$lib/converters/rtf';
-	import { contractToHtml } from '$lib/converters/word';
-	import { createStandaloneAdapter } from '$lib/adapters/standalone-adapter';
-	import { getLanguage } from '$lib/languages';
-	import Toolbar from '$lib/components/Toolbar.svelte';
-	import ContractLayout from '$lib/components/canvas/ContractLayout.svelte';
-	import ContractAgreementView from '$lib/components/canvas/ContractAgreementView.svelte';
-	import ContractExampleDataView from '$lib/components/canvas/ContractExampleDataView.svelte';
-	import ContractPatternsTab from '$lib/components/canvas/ContractPatternsTab.svelte';
-	import ContractTrustRulesTab from '$lib/components/canvas/ContractTrustRulesTab.svelte';
-	import DictionaryTableView from '$lib/components/canvas/DictionaryTableView.svelte';
-	import CardEditModal from '$lib/components/canvas/CardEditModal.svelte';
-	import type { ContextNode } from '$lib/cp-shared';
-	import type { ExampleDataRow } from '$lib/types';
+	} from '#lib/stores/contract.svelte.ts';
+	import { contractToContextPlane, contextPlaneToContract } from '#lib/converters/context-plane.ts';
+	import { seedDemoIfEmpty } from '#lib/stores/demo-seed.ts';
+	import { contractToRtf } from '#lib/converters/rtf.ts';
+	import { contractToHtml } from '#lib/converters/word.ts';
+	import { createStandaloneAdapter } from '#lib/adapters/standalone-adapter.ts';
+	import { getLanguage } from '#lib/languages/index.ts';
+	import Toolbar from '#lib/components/Toolbar.svelte';
+	import ContractLayout from '#lib/components/canvas/ContractLayout.svelte';
+	import ContractAgreementView from '#lib/components/canvas/ContractAgreementView.svelte';
+	import ContractExampleDataView from '#lib/components/canvas/ContractExampleDataView.svelte';
+	import ContractPatternsTab from '#lib/components/canvas/ContractPatternsTab.svelte';
+	import ContractTrustRulesTab from '#lib/components/canvas/ContractTrustRulesTab.svelte';
+	import DictionaryTableView from '#lib/components/canvas/DictionaryTableView.svelte';
+	import CardEditModal from '#lib/components/canvas/CardEditModal.svelte';
+	import type { ContextNode } from '#lib/cp-shared.ts';
+	import type { ExampleDataRow } from '#lib/types.ts';
 
 	// 12 Steps is the way in, so the app opens on it, like the Concept Model and the Information Product Canvas
 	let activeTab = $state<string>('steps');

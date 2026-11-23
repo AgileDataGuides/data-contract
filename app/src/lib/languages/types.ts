@@ -12,7 +12,7 @@
  * and registering it in index.ts. No core schema changes required.
  */
 
-import type { ContextNode, ContextLink } from '$lib/cp-shared';
+import type { ContextNode, ContextLink } from '#lib/cp-shared.ts';
 
 export interface GraphData {
 	nodes: ContextNode[];

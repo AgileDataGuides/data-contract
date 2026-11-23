@@ -2,7 +2,7 @@
  * Language registry — maps language IDs to Language implementations.
  *
  * Usage:
- *   import { getLanguage, listLanguages } from '$lib/languages';
+ *   import { getLanguage, listLanguages } from '#lib/languages/index.ts';
  *   const bitol = getLanguage('bitol');
  *   const yaml = bitol?.export(graphData, rootNodeId);
  */

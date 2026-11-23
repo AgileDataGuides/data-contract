@@ -11,7 +11,7 @@ import type {
 	ContractPatternType,
 	ContractPatternOverride
 } from '../types';
-import { getDeliveryTypeByLabel } from '$lib/shared-data/delivery-types';
+import { getDeliveryTypeByLabel } from '#lib/shared-data/delivery-types.ts';
 
 /**
  * Normalise lineage items to the PROV-O aligned shape.

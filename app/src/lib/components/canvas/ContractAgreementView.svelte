@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { ContextNode, ContextLink } from '$lib/cp-shared';
+	import type { ContextNode, ContextLink } from '#lib/cp-shared.ts';
 	import { contextPlaneToContract } from '../../converters/context-plane';
 
 	let {

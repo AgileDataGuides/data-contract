@@ -36,8 +36,8 @@
  * Concepts become Relationships too.
  */
 
-import type { ContextLink, ContextNode } from '$lib/cp-shared';
-import { getNodeLabels } from '$lib/cp-shared';
+import type { ContextLink, ContextNode } from '#lib/cp-shared.ts';
+import { getNodeLabels } from '#lib/cp-shared.ts';
 import type { GraphData, Language, ValidationResult } from './types.js';
 import {
 	type BlankNode,
